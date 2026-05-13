@@ -1,0 +1,105 @@
+---
+title: "SQL Projects"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">SQL · Data Modeling · Business Logic</p>
+
+<div class="lang lang-pt">
+
+# Projetos de análise em SQL
+
+Esta página reúne a forma como estruturo estudos e entregas com SQL dentro do portfólio: contexto de negócio, lógica analítica, modelagem, construção de métricas e impacto gerado.
+
+</div>
+
+<div class="lang lang-en">
+
+# SQL analysis projects
+
+This page shows how I structure SQL-based studies and deliverables inside the portfolio: business context, analytical logic, modeling, metric building, and resulting impact.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## O que o visitante verá aqui
+
+- problema de negócio que motivou a análise
+- transformação de dados e lógica usada nas consultas
+- definição de métricas, filtros e agregações
+- respostas encontradas a partir dos dados
+- link opcional para o repositório completo no GitHub
+
+</div>
+
+<div class="lang lang-en">
+
+## What visitors will find here
+
+- the business problem behind the analysis
+- data transformation and logic used in the queries
+- metric, filter, and aggregation design
+- answers extracted from the data
+- an optional link to the full GitHub repository
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Tipos de projeto que se encaixam nesta área
+
+- análise de funil e conversão
+- segmentação de clientes
+- criação de tabelas analíticas
+- consultas com CTEs e window functions
+- validação de qualidade de dados
+
+</div>
+
+<div class="lang lang-en">
+
+## Project types that fit this section
+
+- funnel and conversion analysis
+- customer segmentation
+- analytical table building
+- queries using CTEs and window functions
+- data quality validation
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Próximo passo
+
+Quando você quiser, posso transformar esta página em um case real com seu projeto SQL, adicionando explicação, prints, trechos de consulta e resultados principais.
+
+</div>
+
+<div class="lang lang-en">
+
+## Next step
+
+Whenever you want, I can turn this page into a real SQL case study with your project details, screenshots, query excerpts, and key outcomes.
+
+</div>
+:::
+</div>

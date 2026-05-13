@@ -1,0 +1,95 @@
+---
+title: "Student Performance"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Python · EDA · Performance Analysis</p>
+
+<div class="lang lang-pt">
+
+# Performance de alunos
+
+Projeto de análise de dados educacionais com foco em entender variáveis associadas ao desempenho acadêmico e identificar padrões que possam orientar estratégias de melhoria.
+
+</div>
+
+<div class="lang lang-en">
+
+# Student performance
+
+Educational data analysis project focused on understanding variables associated with academic performance and identifying patterns that may guide improvement strategies.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Contexto
+
+Análises de performance estudantil ajudam a observar fatores relacionados a resultado, engajamento e possíveis desigualdades entre perfis. Aqui, a proposta é comunicar esses padrões com clareza e foco analítico.
+
+</div>
+
+<div class="lang lang-en">
+
+## Context
+
+Student performance analyses help reveal factors related to results, engagement, and potential inequalities across profiles. Here, the goal is to communicate those patterns clearly and with analytical focus.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Perguntas de análise
+
+- quais variáveis apresentam maior relação com o desempenho
+- como diferentes perfis se comportam em termos de resultado
+- onde aparecem oportunidades de melhoria ou atenção
+- como resumir os achados de forma útil para decisão
+
+</div>
+
+<div class="lang lang-en">
+
+## Analysis questions
+
+- which variables show the strongest relationship with performance
+- how different profiles behave in terms of results
+- where improvement opportunities or warning areas appear
+- how to summarize findings in a decision-useful way
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Ferramentas utilizadas
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+</div>
+
+<div class="lang lang-en">
+
+## Tools used
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+</div>
+:::
+</div>

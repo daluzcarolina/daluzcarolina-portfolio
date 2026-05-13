@@ -1,0 +1,95 @@
+---
+title: "BMI Analysis"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Python · EDA · Health Data</p>
+
+<div class="lang lang-pt">
+
+# Análise de IMC
+
+Projeto de análise exploratória com foco em compreender a distribuição do índice de massa corporal e os padrões presentes em diferentes perfis observados no conjunto de dados.
+
+</div>
+
+<div class="lang lang-en">
+
+# BMI analysis
+
+Exploratory analysis project focused on understanding body mass index distribution and the patterns observed across different profiles in the dataset.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Contexto
+
+O IMC é uma métrica simples, mas útil, para observar tendências populacionais relacionadas a peso e altura. Neste projeto, a análise foi estruturada para identificar distribuição, dispersão e diferenças entre grupos.
+
+</div>
+
+<div class="lang lang-en">
+
+## Context
+
+BMI is a simple but useful metric for observing population trends related to weight and height. In this project, the analysis was structured to identify distribution, dispersion, and differences among groups.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## O que a análise pode responder
+
+- como o IMC se distribui na base
+- quais perfis aparecem com maior frequência
+- se existem grupos com tendência a valores mais altos ou mais baixos
+- quais variáveis ajudam a explicar a diferença entre perfis
+
+</div>
+
+<div class="lang lang-en">
+
+## What the analysis can answer
+
+- how BMI is distributed in the dataset
+- which profiles appear more frequently
+- whether there are groups leaning toward higher or lower values
+- which variables help explain profile differences
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Ferramentas utilizadas
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+</div>
+
+<div class="lang lang-en">
+
+## Tools used
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+</div>
+:::
+</div>

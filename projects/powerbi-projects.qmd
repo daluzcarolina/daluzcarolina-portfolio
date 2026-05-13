@@ -1,0 +1,105 @@
+---
+title: "Power BI Projects"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Power BI · DAX · Storytelling</p>
+
+<div class="lang lang-pt">
+
+# Dashboards e projetos em Power BI
+
+Esta página foi preparada para apresentar dashboards, critérios de modelagem, estrutura de KPIs e decisões visuais diretamente no portfólio, antes mesmo de a pessoa abrir o GitHub.
+
+</div>
+
+<div class="lang lang-en">
+
+# Dashboards and Power BI projects
+
+This page is designed to present dashboards, modeling choices, KPI structure, and visual decisions directly inside the portfolio before someone even opens GitHub.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## O que pode ser mostrado aqui
+
+- objetivo do dashboard e público-alvo
+- estrutura das métricas e KPIs
+- decisões de layout e navegação
+- filtros, segmentações e hierarquias
+- principais insights e recomendações
+
+</div>
+
+<div class="lang lang-en">
+
+## What can be shown here
+
+- dashboard objective and target audience
+- KPI and metric structure
+- layout and navigation decisions
+- filters, slicers, and hierarchies
+- main insights and recommendations
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Tipos de entrega ideais
+
+- dashboards executivos
+- painéis operacionais
+- análises de vendas e performance
+- acompanhamento de metas
+- visualizações para tomada de decisão
+
+</div>
+
+<div class="lang lang-en">
+
+## Ideal deliverable types
+
+- executive dashboards
+- operational panels
+- sales and performance analysis
+- target monitoring
+- decision-oriented visualizations
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Próximo passo
+
+Se você me mandar um projeto de Power BI específico, eu posso substituir esta página por um case completo com descrição, prints, lógica analítica e botão para o GitHub.
+
+</div>
+
+<div class="lang lang-en">
+
+## Next step
+
+If you send me a specific Power BI project, I can replace this page with a full case study including description, screenshots, analytical logic, and a GitHub button.
+
+</div>
+:::
+</div>

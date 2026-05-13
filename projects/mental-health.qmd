@@ -1,0 +1,213 @@
+---
+title: "Teen Mental Health EDA"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Python · Power BI · EDA</p>
+
+<div class="lang lang-pt">
+
+# Saúde mental e uso de redes sociais em adolescentes
+
+Análise exploratória de dados para investigar a relação entre uso de redes sociais e indicadores de saúde mental em adolescentes, considerando também sono, atividade física e comportamento digital.
+
+</div>
+
+<div class="lang lang-en">
+
+# Teen mental health and social media usage
+
+Exploratory data analysis focused on investigating the relationship between social media usage and mental health indicators among teenagers, also considering sleep, physical activity, and digital behavior.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina/teen-mental-health-eda){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-highlight-grid}
+::: {.project-highlight}
+### EDA
+<span class="lang lang-pt">análise exploratória com teste de hipóteses</span>
+<span class="lang lang-en">exploratory analysis with hypothesis testing</span>
+:::
+::: {.project-highlight}
+### Power BI
+<span class="lang lang-pt">dashboard complementar</span>
+<span class="lang lang-en">companion dashboard</span>
+:::
+::: {.project-highlight}
+### Insight crítico
+<span class="lang lang-pt">ausência de padrões fortes no dataset</span>
+<span class="lang lang-en">lack of strong patterns in the dataset</span>
+:::
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Sobre o projeto
+
+O objetivo desta análise foi investigar a hipótese de que o uso excessivo de redes sociais estaria associado a impactos negativos na saúde mental de adolescentes. Foram analisadas variáveis relacionadas ao tempo de uso, comportamento antes de dormir e indicadores psicológicos, buscando identificar padrões e possíveis associações.
+
+</div>
+
+<div class="lang lang-en">
+
+## About the project
+
+The goal of this analysis was to investigate the hypothesis that excessive social media usage would be associated with negative impacts on teen mental health. Variables related to usage time, bedtime behavior, and psychological indicators were analyzed in search of patterns and possible associations.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Perguntas investigadas
+
+- O tempo diário de uso de redes sociais está associado a níveis mais altos de estresse, ansiedade e dependência?
+- O uso de telas antes de dormir impacta a quantidade de sono?
+- A quantidade de sono está relacionada à saúde mental?
+- A atividade física atua como fator de proteção?
+
+</div>
+
+<div class="lang lang-en">
+
+## Questions investigated
+
+- Is daily social media usage associated with higher levels of stress, anxiety, and addiction?
+- Does screen use before sleep affect sleep duration?
+- Is sleep duration related to mental health?
+- Does physical activity act as a protective factor?
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Principais achados
+
+- Não foram identificadas correlações estatisticamente relevantes entre uso de redes sociais e indicadores de saúde mental
+- O uso antes de dormir não apresentou relação clara com horas de sono
+- Atividade física também não mostrou associação consistente com os indicadores psicológicos analisados
+- As distribuições visuais dos indicadores apareceram praticamente uniformes, sem tendências claras
+
+</div>
+
+<div class="lang lang-en">
+
+## Main findings
+
+- No statistically meaningful correlations were identified between social media usage and mental health indicators
+- Screen use before sleep did not show a clear relationship with sleep duration
+- Physical activity also did not show a consistent association with the analyzed psychological indicators
+- Visual distributions of the indicators appeared largely uniform, without clear trends
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Insight principal
+
+A ausência de relações significativas sugere que o fenômeno analisado é multifatorial e que o uso de redes sociais, isoladamente, não explica os indicadores de saúde mental presentes neste dataset.
+
+</div>
+
+<div class="lang lang-en">
+
+## Key insight
+
+The lack of significant relationships suggests that the phenomenon is multifactorial and that social media usage alone does not explain the mental health indicators present in this dataset.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Dashboard em Power BI
+
+Além do notebook, o projeto conta com um dashboard em Power BI para resumir os principais indicadores e facilitar a leitura visual dos resultados. Pelo template `.pbit`, o painel inclui:
+
+- card de uso médio diário de redes sociais
+- card de nível médio de estresse
+- card de média de horas de sono
+- visual sobre estresse por faixa de uso de redes sociais
+- visual combinando estresse e padrões de sono
+- visual comparando ansiedade e dependência por uso de redes sociais
+
+</div>
+
+<div class="lang lang-en">
+
+## Power BI dashboard
+
+In addition to the notebook, the project includes a Power BI dashboard to summarize the main indicators and make the findings easier to read visually. Based on the `.pbit` template, the dashboard includes:
+
+- a card for average daily social media usage
+- a card for average stress level
+- a card for average sleep hours
+- a visual on stress by social media usage band
+- a visual combining stress and sleep patterns
+- a visual comparing anxiety and addiction by social media usage
+
+</div>
+
+![Dashboard do projeto Teen Mental Health](images/teen-mental-health-dashboard.png)
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Limitações e próximos passos
+
+- possível natureza sintética ou simplificada do dataset
+- ausência de variáveis sociais, econômicas e psicológicas mais profundas
+- análise baseada principalmente em correlação linear
+- próximos passos sugeridos no projeto: reproduzir a análise em SQL, expandir o dashboard no Power BI e explorar abordagens não lineares
+
+</div>
+
+<div class="lang lang-en">
+
+## Limitations and next steps
+
+- possible synthetic or simplified nature of the dataset
+- lack of deeper social, economic, and psychological variables
+- analysis based mainly on linear correlation
+- suggested next steps in the project: reproduce the analysis in SQL, expand the Power BI dashboard, and explore nonlinear approaches
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Ferramentas utilizadas
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter Notebook` `Kaggle` `Power BI`
+
+</div>
+
+<div class="lang lang-en">
+
+## Tools used
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter Notebook` `Kaggle` `Power BI`
+
+</div>
+:::
+</div>

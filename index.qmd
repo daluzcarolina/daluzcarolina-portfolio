@@ -1,0 +1,325 @@
+---
+title: "Portfolio"
+page-layout: full
+title-block: false
+toc: false
+---
+
+::: {.hero-shell}
+::: {.hero-grid}
+::: {.hero-copy}
+<p class="lang lang-pt"><code>Dados · BI · Analytics</code></p>
+<p class="lang lang-en"><code>Data · BI · Analytics</code></p>
+
+<div class="lang lang-pt">
+
+# Transformo projetos de dados em narrativas visuais claras e profissionais.
+
+Construí este espaço em Quarto para reunir estudos, dashboards, notebooks e cases publicados no GitHub de um jeito mais elegante, fácil de navegar e pronto para apresentar em processos seletivos, networking ou clientes.
+
+</div>
+
+<div class="lang lang-en">
+
+# I turn data projects into clear, professional visual narratives.
+
+I built this Quarto space to showcase studies, dashboards, notebooks, and GitHub case studies in a way that feels more elegant, easier to navigate, and ready for hiring processes, networking, or client-facing work.
+
+</div>
+
+::: {.hero-actions}
+<span class="lang lang-pt">[Ver projetos](#projetos){.primary-button}</span>
+<span class="lang lang-en">[View projects](#projetos){.primary-button}</span>
+<span class="lang lang-pt">[Sobre mim](about.qmd){.secondary-button}</span>
+<span class="lang lang-en">[About me](about.qmd){.secondary-button}</span>
+:::
+:::
+
+::: {.hero-stats}
+::: {.stat-card}
+### 10+
+<span class="lang lang-pt">Projetos publicados</span>
+<span class="lang lang-en">Published projects</span>
+:::
+::: {.stat-card}
+### Python + SQL
+<span class="lang lang-pt">Base analítica sólida</span>
+<span class="lang lang-en">Strong analytical foundation</span>
+:::
+::: {.stat-card}
+### BI
+<span class="lang lang-pt">Dashboards e storytelling</span>
+<span class="lang lang-en">Dashboards and storytelling</span>
+:::
+::: {.stat-card}
+### GitHub
+<span class="lang lang-pt">Portfólio versionado</span>
+<span class="lang lang-en">Versioned portfolio</span>
+:::
+:::
+:::
+:::
+
+::: {.section-shell #destaques}
+<p class="lang lang-pt"><code>Posicionamento</code></p>
+<p class="lang lang-en"><code>Positioning</code></p>
+
+<div class="lang lang-pt">
+
+## O que este portfólio mostra
+
+Cada projeto aqui foi pensado para demonstrar raciocínio analítico, organização técnica e capacidade de transformar dados em recomendações úteis para negócio.
+
+</div>
+
+<div class="lang lang-en">
+
+## What this portfolio shows
+
+Each project here is designed to demonstrate analytical thinking, technical organization, and the ability to turn data into useful business recommendations.
+
+</div>
+
+::: {.feature-grid}
+::: {.feature-card}
+<div class="lang lang-pt">
+
+### Análises exploratórias
+
+Projetos com limpeza, exploração, hipóteses e interpretação de dados com foco em clareza.
+
+</div>
+<div class="lang lang-en">
+
+### Exploratory analysis
+
+Projects involving data cleaning, exploration, hypothesis testing, and interpretation with a strong focus on clarity.
+
+</div>
+
+`pandas` `numpy` `seaborn`
+:::
+::: {.feature-card}
+<div class="lang lang-pt">
+
+### Dashboards e BI
+
+Entregas voltadas para visualização executiva, KPIs, indicadores operacionais e acompanhamento de performance.
+
+</div>
+<div class="lang lang-en">
+
+### Dashboards and BI
+
+Deliverables focused on executive visualization, KPIs, operational indicators, and performance monitoring.
+
+</div>
+
+`Power BI` `DAX` `Storytelling`
+:::
+::: {.feature-card}
+<div class="lang lang-pt">
+
+### Pipelines e SQL
+
+Consultas, modelagem e fluxos de dados para deixar a análise mais confiável e reproduzível.
+
+</div>
+<div class="lang lang-en">
+
+### Pipelines and SQL
+
+Queries, modeling, and data workflows that make analysis more reliable and reproducible.
+
+</div>
+
+`SQL` `ETL` `BigQuery`
+:::
+:::
+:::
+
+::: {.section-shell #projetos}
+<p class="lang lang-pt"><code>Projetos selecionados</code></p>
+<p class="lang lang-en"><code>Selected projects</code></p>
+
+<div class="lang lang-pt">
+
+## Trabalhos em destaque
+
+Agora os projetos podem ser explorados dentro do próprio portfólio. O GitHub continua disponível como apoio para quem quiser ver o repositório completo.
+
+</div>
+
+<div class="lang lang-en">
+
+## Featured work
+
+Projects can now be explored directly inside the portfolio. GitHub remains available as a secondary option for anyone who wants to inspect the full repository.
+
+</div>
+
+::: {.project-grid}
+::: {.project-card .project-card-featured}
+::: {.project-visual}
+<span class="lang lang-pt"><code>Bem-estar</code></span>
+<span class="lang lang-en"><code>Well-being</code></span>
+:::
+
+::: {.project-body}
+`Python · Power BI · EDA`
+
+<div class="lang lang-pt">
+
+### MentalHealth
+
+Análise exploratória sobre uso de redes sociais, sono e indicadores de saúde mental em adolescentes, complementada por dashboard em Power BI para leitura visual dos principais sinais observados.
+
+**Destaque:** projeto forte para portfólio por combinar interpretação crítica, evidência analítica e apresentação visual em dashboard.
+
+</div>
+
+<div class="lang lang-en">
+
+### MentalHealth
+
+Exploratory analysis on social media usage, sleep habits, and mental health indicators among teenagers, complemented by a Power BI dashboard for visual reading of the main observed signals.
+
+**Highlight:** a strong portfolio project because it combines critical interpretation, analytical evidence, and visual presentation through a dashboard.
+
+</div>
+
+::: {.project-links}
+<span class="lang lang-pt">[Ver projeto](projects/mental-health.qmd)</span>
+<span class="lang lang-en">[View project](projects/mental-health.qmd)</span>
+[GitHub](https://github.com/daluzcarolina/teen-mental-health-eda){target="_blank" rel="noopener"}
+:::
+:::
+:::
+
+::: {.project-card}
+::: {.project-visual}
+<span class="lang lang-pt"><code>Análise global</code></span>
+<span class="lang lang-en"><code>Global analysis</code></span>
+:::
+
+::: {.project-body}
+`Python · Pandas · Scikit-learn`
+
+<div class="lang lang-pt">
+
+### Custo de vida por país
+
+Análise exploratória e modelagem preditiva com dados do Numbeo 2024 para comparar custo de vida, aluguel, alimentação e poder de compra em mais de 100 países.
+
+</div>
+
+<div class="lang lang-en">
+
+### Cost of living by country
+
+Exploratory analysis and predictive modeling using Numbeo 2024 data to compare cost of living, rent, groceries, and purchasing power across more than 100 countries.
+
+</div>
+
+::: {.project-links}
+<span class="lang lang-pt">[Ver projeto](projects/cost-of-living.qmd)</span>
+<span class="lang lang-en">[View project](projects/cost-of-living.qmd)</span>
+[GitHub](https://github.com/daluzcarolina/Cost-of-Living-by-Country){target="_blank" rel="noopener"}
+:::
+:::
+:::
+
+::: {.project-card}
+::: {.project-visual}
+<span class="lang lang-pt"><code>Saúde</code></span>
+<span class="lang lang-en"><code>Health</code></span>
+:::
+
+::: {.project-body}
+`Python · EDA · Health Data`
+
+<div class="lang lang-pt">
+
+### Análise de IMC
+
+Estudo voltado para compreender padrões de índice de massa corporal, distribuição dos perfis e fatores que podem influenciar diferenças entre grupos analisados.
+
+</div>
+
+<div class="lang lang-en">
+
+### BMI analysis
+
+Study focused on understanding body mass index patterns, profile distribution, and factors that may influence differences across analyzed groups.
+
+</div>
+
+::: {.project-links}
+<span class="lang lang-pt">[Ver projeto](projects/imc-analysis.qmd)</span>
+<span class="lang lang-en">[View project](projects/imc-analysis.qmd)</span>
+[GitHub](https://github.com/daluzcarolina){target="_blank" rel="noopener"}
+:::
+:::
+:::
+
+::: {.project-card}
+::: {.project-visual}
+<span class="lang lang-pt"><code>Educação</code></span>
+<span class="lang lang-en"><code>Education</code></span>
+:::
+
+::: {.project-body}
+`Python · EDA · Performance Analysis`
+
+<div class="lang lang-pt">
+
+### Performance de alunos
+
+Análise de desempenho acadêmico com foco em variáveis que ajudam a explicar diferenças de resultado, padrões de comportamento e oportunidades de melhoria.
+
+</div>
+
+<div class="lang lang-en">
+
+### Student performance
+
+Academic performance analysis focused on variables that help explain result differences, behavioral patterns, and improvement opportunities.
+
+</div>
+
+::: {.project-links}
+<span class="lang lang-pt">[Ver projeto](projects/student-performance.qmd)</span>
+<span class="lang lang-en">[View project](projects/student-performance.qmd)</span>
+[GitHub](https://github.com/daluzcarolina){target="_blank" rel="noopener"}
+:::
+:::
+:::
+:::
+:::
+
+::: {.section-shell .contact-shell #contato}
+<p class="lang lang-pt"><code>Contato</code></p>
+<p class="lang lang-en"><code>Contact</code></p>
+
+<div class="lang lang-pt">
+
+## Vamos conectar?
+
+Se você trabalha com dados, analytics, BI ou quer conversar sobre projetos, este site pode funcionar como sua apresentação profissional central.
+
+</div>
+
+<div class="lang lang-en">
+
+## Let’s connect?
+
+If you work with data, analytics, or BI and want to talk about projects, this site can serve as your central professional presentation.
+
+</div>
+
+::: {.contact-links}
+[GitHub](https://github.com/daluzcarolina){.contact-pill target="_blank" rel="noopener"}
+[LinkedIn](https://linkedin.com/carolinaluzsilva){.contact-pill target="_blank" rel="noopener"}
+[Email](mailto:carolinaluz97@gmail.com){.contact-pill}
+:::
+:::

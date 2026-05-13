@@ -1,0 +1,28 @@
+project:
+  type: website
+
+website:
+  title: "Data Portfolio"
+  navbar:
+    background: transparent
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: index.qmd#projetos
+        text: Projects
+      - href: about.qmd
+        text: About
+    right:
+      - href: index.qmd#contato
+        text: Contact
+  page-footer:
+    left: "Built with Quarto to present data projects with clarity."
+    right: "GitHub · Quarto · Data Portfolio"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    include-after-body: lang-toggle.html

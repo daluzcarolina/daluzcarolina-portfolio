@@ -1,0 +1,46 @@
+---
+title: "About"
+toc: false
+---
+
+<div class="lang lang-pt">
+
+# Sobre este portfólio
+
+Este site foi construído em Quarto para apresentar projetos de dados de forma mais organizada, visual e profissional do que um repositório isolado no GitHub.
+
+## Principais informações
+
+- Formada em Análise e Desenvolvimento pelo Centro Universitário IESB
+- Moro atualmente em Brasília, Brasil
+- Meu foco principal é dados, BI e ciência de dados
+- Utilizo Python, SQL, Power BI, R e Looker
+- Identificação de padrões e oportunidades em dados, com geração de insights acionáveis e recomendações de melhoria
+- Português nativo e inglês avançado para conversação, leitura e escrita
+
+## Sobre mim
+
+Profissional em início de carreira em análise de dados, com foco em transformar dados em insights acionáveis por meio da identificação de padrões e oportunidades. Busco aprimorar continuamente a clareza e a objetividade das análises para gerar valor na tomada de decisão.
+
+</div>
+
+<div class="lang lang-en">
+
+# About this portfolio
+
+This site was built with Quarto to present data projects in a more organized, visual, and professional way than an isolated GitHub repository.
+
+## Key information
+
+- Graduated in Analysis and Development from Centro Universitário IESB
+- Currently based in Brasília, Brazil
+- My main focus is data, BI, and data science
+- I work with Python, SQL, Power BI, R, and Looker
+- Identification of patterns and opportunities in data, generating actionable insights and recommendations for improvement
+- Native Portuguese and advanced English for conversation, reading, and writing
+
+## About me
+
+I am an early-career data professional focused on turning data into actionable insights through pattern recognition and opportunity discovery. I continuously work on making analyses clearer and more objective so they can generate real value in decision-making.
+
+</div>

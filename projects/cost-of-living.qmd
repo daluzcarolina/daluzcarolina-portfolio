@@ -1,0 +1,197 @@
+---
+title: "Cost of Living by Country"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Python · Pandas · Scikit-learn</p>
+
+<div class="lang lang-pt">
+
+# Custo de vida por país
+
+Estudo de análise exploratória e modelagem preditiva com foco em comparar custo de vida, aluguel, alimentação, restaurantes e poder de compra em mais de 100 países.
+
+</div>
+
+<div class="lang lang-en">
+
+# Cost of living by country
+
+Exploratory analysis and predictive modeling study focused on comparing cost of living, rent, groceries, restaurants, and purchasing power across more than 100 countries.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina/Cost-of-Living-by-Country){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Abrir notebook](https://github.com/daluzcarolina/Cost-of-Living-by-Country/blob/main/cost-of-living-by-country.ipynb){.secondary-button target="_blank" rel="noopener"}</span>
+<span class="lang lang-en">[Open notebook](https://github.com/daluzcarolina/Cost-of-Living-by-Country/blob/main/cost-of-living-by-country.ipynb){.secondary-button target="_blank" rel="noopener"}</span>
+:::
+</div>
+
+::: {.project-highlight-grid}
+::: {.project-highlight}
+### 100+
+<span class="lang lang-pt">países analisados</span>
+<span class="lang lang-en">countries analyzed</span>
+:::
+::: {.project-highlight}
+### Numbeo 2024
+<span class="lang lang-pt">base comparativa global</span>
+<span class="lang lang-en">global comparative dataset</span>
+:::
+::: {.project-highlight}
+### Random Forest
+<span class="lang lang-pt">modelo para prever aluguel</span>
+<span class="lang lang-en">model to predict rent index</span>
+:::
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Contexto
+
+Entender como o custo de vida varia entre países é útil para decisões estratégicas de expansão, mobilidade internacional e avaliação de mercado. Neste projeto, usei dados do índice Numbeo 2024 para investigar padrões entre custo de vida, aluguel, alimentação e poder de compra.
+
+</div>
+
+<div class="lang lang-en">
+
+## Context
+
+Understanding how cost of living varies across countries is useful for strategic expansion, international mobility, and market evaluation decisions. In this project, I used Numbeo 2024 index data to investigate patterns among cost of living, rent, groceries, and purchasing power.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Perguntas de negócio
+
+- Quais países apresentam os maiores e menores custos de vida?
+- Como aluguel, alimentação e restaurantes se relacionam com o custo geral?
+- O poder de compra acompanha o aumento do custo de vida?
+- Como o Brasil se posiciona nesse cenário?
+- É possível prever o índice de aluguel a partir das demais variáveis?
+
+</div>
+
+<div class="lang lang-en">
+
+## Business questions
+
+- Which countries have the highest and lowest cost of living?
+- How do rent, groceries, and restaurant prices relate to the overall cost level?
+- Does purchasing power keep up with higher living costs?
+- How does Brazil compare in this scenario?
+- Is it possible to predict the rent index from the other variables?
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Abordagem
+
+1. Carregamento e inspeção inicial do dataset
+2. Análise descritiva das variáveis
+3. Visualizações exploratórias para identificar correlações
+4. Comparação entre extremos globais e recorte do Brasil
+5. Modelagem preditiva com Random Forest para previsão de aluguel
+6. Avaliação com métricas como MSE, R² e validação cruzada
+
+</div>
+
+<div class="lang lang-en">
+
+## Approach
+
+1. Initial dataset loading and inspection
+2. Descriptive analysis of the variables
+3. Exploratory visualizations to identify correlations
+4. Comparison of global extremes and a Brazil-focused cut
+5. Predictive modeling with Random Forest for rent prediction
+6. Evaluation with metrics such as MSE, R², and cross-validation
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Principais insights
+
+- Países mais caros tendem a se concentrar na Europa Ocidental e na Oceania
+- Países mais baratos aparecem com maior frequência no Sul da Ásia e na África
+- Há correlação positiva entre custo de vida, aluguel, alimentação e restaurantes
+- O poder de compra local é mais disperso, mostrando que países caros não necessariamente compensam em renda real
+- O Brasil aparece com custo de vida abaixo da média global, mas com poder de compra relativamente baixo
+
+</div>
+
+<div class="lang lang-en">
+
+## Main insights
+
+- The most expensive countries tend to cluster in Western Europe and Oceania
+- The least expensive countries appear more often in South Asia and Africa
+- There is a positive correlation among cost of living, rent, groceries, and restaurants
+- Local purchasing power is more dispersed, showing that expensive countries do not necessarily compensate with real income
+- Brazil appears below the global average in cost of living, but with relatively low purchasing power
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Aplicação prática
+
+Este projeto pode apoiar:
+
+- empresas avaliando países para abertura de novas filiais
+- profissionais considerando relocação internacional
+- análises comparativas de mercado e qualidade de vida
+- discussões sobre custo de operação e atratividade econômica
+
+</div>
+
+<div class="lang lang-en">
+
+## Practical application
+
+This project can support:
+
+- companies evaluating countries for opening new branches
+- professionals considering international relocation
+- comparative market and quality-of-life analysis
+- discussions around operating cost and economic attractiveness
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Ferramentas utilizadas
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Scikit-learn` `Jupyter Notebook`
+
+</div>
+
+<div class="lang lang-en">
+
+## Tools used
+
+`Python` `Pandas` `Matplotlib` `Seaborn` `Scikit-learn` `Jupyter Notebook`
+
+</div>
+:::
+</div>
