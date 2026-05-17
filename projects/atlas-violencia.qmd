@@ -1,0 +1,191 @@
+---
+title: "Atlas Violência"
+toc: false
+---
+
+::: {.project-page}
+<p class="lang lang-pt"><a href="../index.qmd" class="back-link">← Voltar ao portfólio</a></p>
+<p class="lang lang-en"><a href="../index.qmd" class="back-link">← Back to portfolio</a></p>
+
+<div class="project-hero-card">
+<p class="project-kicker">Python · SQL · Power BI</p>
+
+<div class="lang lang-pt">
+
+# Homicídios de mulheres no Brasil (1989–2024)
+
+Análise exploratória de dados sobre homicídios femininos no Brasil ao longo de 35 anos, com cobertura das 27 unidades federativas e integração entre Python, SQL e Power BI para responder perguntas sobre evolução histórica, padrões regionais e variações percentuais por estado.
+
+</div>
+
+<div class="lang lang-en">
+
+# Female homicides in Brazil (1989–2024)
+
+Exploratory data analysis on female homicides in Brazil over 35 years, covering all 27 federal units and integrating Python, SQL, and Power BI to answer questions about historical evolution, regional patterns, and percentage variation by state.
+
+</div>
+
+::: {.project-actions}
+[GitHub](https://github.com/daluzcarolina/atlas-violencia-analise){.primary-button target="_blank" rel="noopener"}
+<span class="lang lang-pt">[Voltar à home](../index.qmd){.secondary-button}</span>
+<span class="lang lang-en">[Back to home](../index.qmd){.secondary-button}</span>
+:::
+</div>
+
+::: {.project-highlight-grid}
+::: {.project-highlight}
+### 1989–2024
+<span class="lang lang-pt">série histórica de 35 anos</span>
+<span class="lang lang-en">35-year historical series</span>
+:::
+::: {.project-highlight}
+### 27 UFs
+<span class="lang lang-pt">cobertura nacional por estado</span>
+<span class="lang lang-en">nationwide state-level coverage</span>
+:::
+::: {.project-highlight}
+### Python + SQL + BI
+<span class="lang lang-pt">pipeline analítico completo</span>
+<span class="lang lang-en">full analytical workflow</span>
+:::
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Contexto
+
+Este projeto analisa a evolução dos homicídios de mulheres no Brasil com base na série histórica do Atlas da Violência. A proposta é combinar preparação de dados em Python, análises relacionais em SQL e visualização em Power BI para transformar uma base pública em leitura analítica clara e acionável.
+
+</div>
+
+<div class="lang lang-en">
+
+## Context
+
+This project analyzes the evolution of female homicides in Brazil using the Atlas da Violência historical series. The goal is to combine data preparation in Python, relational analysis in SQL, and visualization in Power BI to turn a public dataset into clear and actionable analytical reading.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Perguntas respondidas
+
+- Qual a evolução histórica dos homicídios femininos no Brasil entre 1989 e 2024?
+- Quais estados concentram o maior volume histórico?
+- Quais regiões apresentam crescimento mais acelerado?
+- Como o crescimento percentual anual varia entre os estados?
+
+</div>
+
+<div class="lang lang-en">
+
+## Questions answered
+
+- What is the historical evolution of female homicides in Brazil between 1989 and 2024?
+- Which states concentrate the highest historical volume?
+- Which regions show the fastest growth?
+- How does yearly percentage growth vary across states?
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Estrutura técnica
+
+- `Python (Pandas)` para limpeza, enriquecimento e análise exploratória
+- `SQL (PostgreSQL)` para análises relacionais e window functions
+- `Power BI` para consolidação visual e dashboard interativo
+
+</div>
+
+<div class="lang lang-en">
+
+## Technical structure
+
+- `Python (Pandas)` for cleaning, enrichment, and exploratory analysis
+- `SQL (PostgreSQL)` for relational analysis and window functions
+- `Power BI` for visual consolidation and interactive dashboarding
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Análises em SQL
+
+O repositório inclui consultas para:
+
+- ranking histórico por estado com `RANK() OVER`
+- crescimento percentual anual por estado com `LAG() OVER`
+- total regional consolidado a partir de 2014
+
+Isso reforça a capacidade de transformar uma base histórica em respostas comparativas e temporais mais robustas.
+
+</div>
+
+<div class="lang lang-en">
+
+## SQL analysis
+
+The repository includes queries for:
+
+- historical ranking by state using `RANK() OVER`
+- yearly percentage growth by state using `LAG() OVER`
+- consolidated regional totals from 2014 onward
+
+This reinforces the ability to turn a historical dataset into stronger comparative and temporal answers.
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Dashboard
+
+O dashboard em Power BI consolida três visões principais:
+
+- evolução histórica nacional
+- comparativo regional por Centro-Oeste, Nordeste, Norte, Sudeste e Sul
+- ranking por unidade federativa
+
+</div>
+
+<div class="lang lang-en">
+
+## Dashboard
+
+The Power BI dashboard consolidates three main views:
+
+- national historical evolution
+- regional comparison across Center-West, Northeast, North, Southeast, and South
+- ranking by federal unit
+
+</div>
+:::
+
+::: {.project-section}
+<div class="lang lang-pt">
+
+## Fonte dos dados
+
+Instituto de Pesquisa Econômica Aplicada (IPEA) — Atlas da Violência, com série histórica de homicídios femininos por unidade federativa entre 1989 e 2024.
+
+</div>
+
+<div class="lang lang-en">
+
+## Data source
+
+Institute for Applied Economic Research (IPEA) — Atlas da Violência, with a historical series of female homicides by federal unit between 1989 and 2024.
+
+</div>
+:::
+</div>

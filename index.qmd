@@ -161,6 +161,43 @@ Projects can now be explored directly inside the portfolio. GitHub remains avail
 ::: {.project-grid}
 ::: {.project-card .project-card-featured}
 ::: {.project-visual}
+<span class="lang lang-pt"><code>Impacto social</code></span>
+<span class="lang lang-en"><code>Social impact</code></span>
+:::
+
+::: {.project-body}
+`Python · SQL · Power BI`
+
+<div class="lang lang-pt">
+
+### Homicídios de mulheres no Brasil
+
+Análise exploratória de dados sobre homicídios femininos no Brasil entre 1989 e 2024, com cobertura das 27 unidades federativas e integração entre Python, SQL e Power BI para responder perguntas sobre evolução histórica, padrões regionais e crescimento percentual por estado.
+
+**Destaque:** projeto forte para portfólio por unir tema de alta relevância pública, análise histórica de longo prazo e apresentação executiva em dashboard.
+
+</div>
+
+<div class="lang lang-en">
+
+### Female homicides in Brazil
+
+Exploratory data analysis on female homicides in Brazil from 1989 to 2024, covering all 27 federal units and integrating Python, SQL, and Power BI to answer questions about historical evolution, regional patterns, and percentage growth by state.
+
+**Highlight:** a strong portfolio project because it combines a socially relevant topic, long-range historical analysis, and executive dashboard presentation.
+
+</div>
+
+::: {.project-links}
+<span class="lang lang-pt">[Ver projeto](projects/atlas-violencia.qmd)</span>
+<span class="lang lang-en">[View project](projects/atlas-violencia.qmd)</span>
+[GitHub](https://github.com/daluzcarolina/atlas-violencia-analise){target="_blank" rel="noopener"}
+:::
+:::
+:::
+
+::: {.project-card}
+::: {.project-visual}
 <span class="lang lang-pt"><code>Bem-estar</code></span>
 <span class="lang lang-en"><code>Well-being</code></span>
 :::
@@ -174,8 +211,6 @@ Projects can now be explored directly inside the portfolio. GitHub remains avail
 
 Análise exploratória sobre uso de redes sociais, sono e indicadores de saúde mental em adolescentes, complementada por dashboard em Power BI para leitura visual dos principais sinais observados.
 
-**Destaque:** projeto forte para portfólio por combinar interpretação crítica, evidência analítica e apresentação visual em dashboard.
-
 </div>
 
 <div class="lang lang-en">
@@ -183,8 +218,6 @@ Análise exploratória sobre uso de redes sociais, sono e indicadores de saúde 
 ### MentalHealth
 
 Exploratory analysis on social media usage, sleep habits, and mental health indicators among teenagers, complemented by a Power BI dashboard for visual reading of the main observed signals.
-
-**Highlight:** a strong portfolio project because it combines critical interpretation, analytical evidence, and visual presentation through a dashboard.
 
 </div>
 
